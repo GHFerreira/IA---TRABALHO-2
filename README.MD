@@ -67,10 +67,10 @@ A escolha da base *Telco Customer Churn* resulta da síntese entre conhecimento 
 5. **Volume Adequado para Validação Cruzada e Busca de Hiperparâmetros:** As **7.043 instâncias** garantem amostragem robusta para divisão estratificada treino/teste e validação cruzada estratificada de 5 *folds*, mantendo tempo de execução viável para o ajuste de hiperparâmetros nos cinco classificadores obrigatórios (incluindo `SVC` com diferentes kernels e valores de $C$).
 
 ### 2.4. Limitações da Coleta
-- **Fotografia transversal (*cross-sectional*):** Não há histórico temporal mês a mês de evolução da fatura ou de abertura de chamados técnicos antes do cancelamento.
-- **Variáveis exógenas não observadas:** Faltam informações sobre disponibilidade e preço de concorrentes por região, qualidade física do sinal/rede e renda familiar.
-- **Ausência implícita no primeiro ciclo de faturamento:** 11 clientes recém-ingressos (`tenure = 0`) possuem `TotalCharges` registrado como espaço em branco (`" "`).
-- **Colinearidade Estrutural:** O atributo `TotalCharges` é aproximadamente proporcional ao produto `tenure × MonthlyCharges`, além de existirem categorias mutuamente dependentes (os 1.526 clientes com `InternetService = No` possuem automaticamente `"No internet service"` em `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV` e `StreamingMovies`; e os 682 clientes com `PhoneService = No` possuem `"No phone service"` em `MultipleLines`).
+- Não há histórico temporal mês a mês de evolução da fatura ou de abertura de chamados técnicos antes do cancelamento.
+- Informações sobre disponibilidade e preço de concorrentes por região, qualidade física do sinal/rede e renda familiar poderiam enriquecer os dados e melhorar a performance dos modelos.
+- **Ausência no primeiro ciclo de faturamento:** 11 clientes recém-ingressos (`tenure = 0`) possuem `TotalCharges` registrado como espaço em branco (`" "`).
+- O atributo `TotalCharges` é aproximadamente proporcional ao produto `tenure × MonthlyCharges`, além de existirem categorias mutuamente dependentes (os 1.526 clientes com `InternetService = No` possuem automaticamente `"No internet service"` em `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV` e `StreamingMovies`; e os 682 clientes com `PhoneService = No` possuem `"No phone service"` em `MultipleLines`).
 - **Perfis Idênticos sem Identificador:** Embora não existam linhas duplicadas considerando `customerID` (0 duplicatas completas), ao desconsiderar `customerID` observam-se 22 linhas com combinações idênticas de atributos e classe (predominantemente novos clientes de 1 mês de contrato com pacotes básicos idênticos).
 
 ---
