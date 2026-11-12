@@ -170,7 +170,7 @@ Toda a exploração estatística e visual foi implementada de forma reprodutíve
 
 ---
 
-### 3.6. Justificativa Técnica das Decisões de Tratamento dos Dados
+### 3.6. Tratamento dos Dados
 
 1. **Tratamento de Valores Ausentes em `TotalCharges`:**
    - As 11 strings em branco (`" "`) em `TotalCharges` são convertidas para `np.nan` e imputadas via `SimpleImputer(strategy='median')` **exclusivamente dentro do `Pipeline` numérico do `ColumnTransformer`**, ajustado apenas nos *folds* de treino. Isso preserva as 7.043 instâncias e impede data leakage no conjunto de teste.
