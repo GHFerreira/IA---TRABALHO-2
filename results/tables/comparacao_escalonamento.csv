@@ -1,0 +1,5 @@
+Modelo,Escalonamento,Accuracy_CV,F1_Macro_CV,ROC_AUC_CV
+KNN,Com StandardScaler,0.7627,0.6876,0.7777
+SVM,Com StandardScaler,0.8039,0.7235,0.7973
+KNN,Sem Escalonamento,0.7632,0.6707,0.7438
+SVM,Sem Escalonamento,0.7346,0.4235,0.7896

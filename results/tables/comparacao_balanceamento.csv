@@ -1,0 +1,9 @@
+Modelo,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,ROC_AUC,Recall_Yes,Precision_Yes,Balanceamento
+Decision Tree,0.7984,0.742,0.7245,0.7321,0.8327,0.5668,0.6347,Original (None)
+SVM,0.7878,0.7275,0.7053,0.7145,0.8266,0.5294,0.6168,Original (None)
+Random Forest,0.8077,0.7585,0.7205,0.735,0.8373,0.5348,0.6734,Original (None)
+AdaBoost,0.8013,0.7483,0.7145,0.7275,0.8452,0.5294,0.6556,Original (None)
+Decision Tree,0.7459,0.7087,0.7579,0.7149,0.8144,0.7834,0.514,Ponderado (balanced)
+SVM,0.7459,0.7074,0.7553,0.714,0.8219,0.7754,0.5142,Ponderado (balanced)
+Random Forest,0.7594,0.715,0.7594,0.7244,0.8363,0.7594,0.5328,Ponderado (balanced)
+AdaBoost,0.6934,0.6899,0.7435,0.6743,0.8208,0.8503,0.4582,Ponderado (balanced)

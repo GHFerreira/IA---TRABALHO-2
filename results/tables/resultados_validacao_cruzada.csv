@@ -1,0 +1,6 @@
+Modelo,Melhores_Hiperparametros,Accuracy_CV,Precision_Macro_CV,Recall_Macro_CV,F1_Macro_CV,ROC_AUC_CV
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 5, 'min_samples_split': 2}",0.7938 ± 0.0073,0.7382 ± 0.0106,0.7067 ± 0.0195,0.7176 ± 0.0154,0.8297 ± 0.0105
+KNN,"{'metric': 'euclidean', 'n_neighbors': 21, 'weights': 'uniform'}",0.7952 ± 0.0112,0.7373 ± 0.0150,0.7273 ± 0.0149,0.7318 ± 0.0146,0.8311 ± 0.0086
+SVM,"{'C': 0.1, 'gamma': 'scale', 'kernel': 'linear'}",0.7991 ± 0.0104,0.7448 ± 0.0155,0.7141 ± 0.0137,0.7260 ± 0.0138,0.8345 ± 0.0131
+Random Forest,"{'max_depth': 10, 'max_features': 'log2', 'n_estimators': 200}",0.8030 ± 0.0100,0.7532 ± 0.0166,0.7102 ± 0.0118,0.7256 ± 0.0128,0.8429 ± 0.0101
+AdaBoost,"{'learning_rate': 1.0, 'n_estimators': 100}",0.8033 ± 0.0117,0.7507 ± 0.0172,0.7198 ± 0.0181,0.7319 ± 0.0176,0.8479 ± 0.0121
