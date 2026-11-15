@@ -1,5 +1,10 @@
+import sys
+from pathlib import Path
+
 import numpy as np
 from sklearn.pipeline import Pipeline
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.supervised.preprocess import (
     carregar_dados,
@@ -105,3 +110,9 @@ def test_avaliar_retorna_metricas_validas():
         assert resultado["Modelo"] == nome
         for chave in chaves_metricas:
             assert 0.0 <= resultado[chave] <= 1.0
+
+
+if __name__ == "__main__":
+    import pytest
+
+    pytest.main([__file__, "-v"])
