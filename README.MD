@@ -1,7 +1,10 @@
 
 # Trabalho 2 — Aprendizado de Máquina e Computação Natural
 
-
+| Aluno | Email |
+| :--- | :--- |
+| Gustavo Henrique D'Anunciação Ferreira | ghferreira92@gmail.com |
+| Eduardo da Silva Torres Grillo | edgrillocefet@gmail.com |
 
 ## 1. Visão Geral do Projeto
 
@@ -105,8 +108,3 @@ Os experimentos consideram três instâncias (10, 30 e 60 itens), com 10 execuç
    Os 12 testes verificam a avaliação das soluções, os limites de peso e volume, o reparo de soluções inválidas, o ótimo da instância pequena, a contagem de avaliações e a consistência dos resultados.
 
 ---
-
-| Aluno | Email |
-| :--- | :--- |
-| Gustavo Henrique D'Anunciação Ferreira | ghferreira92@gmail.com |
-| Eduardo da Silva Torres Grillo | edgrillocefet@gmail.com |
