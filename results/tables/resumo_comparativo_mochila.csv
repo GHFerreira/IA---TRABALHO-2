@@ -1,0 +1,10 @@
+﻿instancia;algoritmo;execucoes;melhor_valor;media_valor;desvio_padrao;taxa_viabilidade_pct;tempo_medio_segundos;avaliacoes_medias;referencia_gulosa
+pequena;AG;10;288;288;0.0;100.0;0.047267;3000;288
+pequena;PSO;10;288;288;0.0;100.0;0.070664;3000;288
+pequena;CLONALG;10;288;288;0.0;100.0;0.035357;3000;288
+media;AG;10;874;873.7;0.483;100.0;0.080719;3000;872
+media;PSO;10;874;873.4;0.843;100.0;0.262713;3000;872
+media;CLONALG;10;874;873.1;1.524;100.0;0.119637;3000;872
+grande;AG;10;1892;1880.1;10.969;100.0;0.152068;3000;1878
+grande;PSO;10;1837;1818.6;14.478;100.0;0.6876;3000;1878
+grande;CLONALG;10;1884;1864.5;12.483;100.0;0.336753;3000;1878

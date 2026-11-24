@@ -2,3 +2,5 @@
 results/tables/*.md
 src/supervised/README_PT1.MD
 reports/
+__pycache__/
+*.pyc
