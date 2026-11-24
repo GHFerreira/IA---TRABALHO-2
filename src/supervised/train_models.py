@@ -116,7 +116,6 @@ def treinar_modelos(X_train, y_train, cv, escalonar=True, class_weight=None, mod
             n_jobs=-1,
         )
         busca.fit(X_train, y_train)
-
         melhores_modelos[nome] = busca.best_estimator_
         idx = busca.best_index_
         res = busca.cv_results_
